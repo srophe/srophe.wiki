@@ -35,6 +35,7 @@ To add to HTML page as a sentence:
  `<div data-template="app:internal-relationships" data-template-display="sentence"/>`
 
  Sentence display will attempt to translate the relation element into an English sentence. Example:
+
  ```
  <relation ref="syriaca:hasLiteraryConnectionToPlace" active="http://syriaca.org/person/13" passive="http://syriaca.org/place/502 http://syriaca.org/place/216 http://syriaca.org/place/1450 http://syriaca.org/place/1451" source="#bib13-2">
   <desc xml:lang="en">This author has a literary connection to places.</desc>
@@ -43,13 +44,14 @@ To add to HTML page as a sentence:
 
 becomes: 
  
-"Ephrem has literary connection to place Izmīd, Ḥarran, Kalkh, Hanzīṭ."
+`Ephrem has literary connection to place Izmīd, Ḥarran, Kalkh, Hanzīṭ.`
 
 or using 'list-description' which lists each related record separately  
 
  '<div data-template="app:internal-relationships" data-template-display="list-description"/>'
 
 becomes: 
+
 ```
 Ephrem  
 ( Qadishe: A Guide to the Syriac Saints A Guide to Syriac Authors )
