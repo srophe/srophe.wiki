@@ -61,21 +61,24 @@ Many application settings can be set in the repo-config.xml file. Options to be 
 12. Map rendering for records with coordinates (coordinates in `tei:location/tei:geo`) 
 Choose between Google or Leafletjs. By adding `@selected=’true’`. If using Google maps you will need to obtain a developer key. You can add your developer key to your access-config.xml file. See more about the access-config.xml
 
-`<maps>
+```
+<maps>
   <option>google</option>
   <option selected="true">leaflet</option>
-</maps>`
+</maps>
+```
 
 13. Javascript Keyboard can be used to display keyboards in other languages. If adding additional keyboards you will need to add the link to the appropriate JavaScript file to the HTML header of  `[$app-root/templates/page.html](https://github.com/srophe/srophe/blob/master/templates/page.html#L28)` (see `[$app-root/resources/keyboard](https://github.com/srophe/srophe/tree/master/resources/keyboard)` for additional keyboard options)
-
-`<keyboard-options>
+```
+<keyboard-options>
    <option id="syriac-phonetic">Syriac Phonetic</option>
    <option id="syriac-standard">Syriac Standard</option>
    <option id="ms-Arabic (101)">Arabic Mod. Standard</option>
    <option id="qwerty">English QWERTY</option>
    <option id="ms-Greek">Greek Mod. Standard</option>
    <option id="ms-Russian">Russian Mod. Standard</option>
-</keyboard-options>`
+</keyboard-options>
+```
 
 14. Configure sub-collections*
 * @name - Short name used in html pages to reference the collection/module name
@@ -83,9 +86,10 @@ Choose between Google or Leafletjs. By adding `@selected=’true’`. If using G
 * @record-URI-pattern - URI for building links to the record views
 * @app-root - Folder name for the sub-collection
 * @data-root - Folder in the data application to use as a filter. 
-   
-`  <collections>            
+ ```  
+<collections>            `
      <collection name="places" title="The Syriac Gazetteer" app-root="geo" data-root="places" record-URI-pattern="http://syriaca.org/place/"/>
-  </collections>`
+</collections>
+```
 
 *Optional items
