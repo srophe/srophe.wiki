@@ -11,7 +11,7 @@ Example:
 `<div data-template="browse:get-all" data-template-collection="places">`
 
 ## Language specific browse 
-Additional browse options include configurable browse options for different language browse options, simply add the correct language parameters to the HTML tab link:
+Additional browse options include configurable browse options for different languages.
 
 Examples: 
 * English (defaults to tei:titleStmt/tei:title):
