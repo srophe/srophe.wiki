@@ -68,7 +68,7 @@ Choose between Google or Leafletjs. By adding `@selected=’true’`. If using G
 </maps>
 ```
 
-13. Javascript Keyboard can be used to display keyboards in other languages. If adding additional keyboards you will need to add the link to the appropriate JavaScript file to the HTML header of  `[$app-root/templates/page.html](https://github.com/srophe/srophe/blob/master/templates/page.html#L28)` (see `[$app-root/resources/keyboard](https://github.com/srophe/srophe/tree/master/resources/keyboard)` for additional keyboard options)
+13. Javascript Keyboard can be used to display keyboards in other languages. If adding additional keyboards you will need to add the link to the appropriate JavaScript file to the HTML header of [$app-root/templates/page.html](https://github.com/srophe/srophe/blob/master/templates/page.html#L28)  (see [$app-root/resources/keyboard](https://github.com/srophe/srophe/tree/master/resources/keyboard) for additional keyboard options)
 ```
 <keyboard-options>
    <option id="syriac-phonetic">Syriac Phonetic</option>
