@@ -15,19 +15,28 @@ Additional browse options include configurable browse options for different lang
 
 Examples: 
 * English (defaults to tei:titleStmt/tei:title):
-  `<li><a href="browse.html?lang=en">English</a></li>`
+  
+`<li><a href="browse.html?lang=en">English</a></li>`
+
 * English on a specific TEI element:
+
   `<li><a href="browse.html?lang=en&element=tei:place/tei:placeName">English Place Names</a></li>`
+
 * Syriac on a place Name (tei:place/tei:placeName):
  _You must include the alpha-filter parameter with the first character of the Alphabet. _
+
   `<li><a href="browse.html?lang=syr&element=tei:place/tei:placeName&alpha-filter=ܐ">Syriac Place Names</a></li>`
+
 * Arabic:
+
   `<li><a href="browse.html?lang=ar&element=tei:place/tei:placeName&alpha-filter=ا">Arabic Place Names</a></li>`
+
 
 The language browse relies on the sorted TEI element having the appropriate language tag in the TEI (@xml:lang). The browse page also provides several alphabetical menus. Currently supplied menus are for English, Syriac, Arabic and Russian, additional menus can easily be added to the browse interface by including the alphabet for the desired language in the `browse:abc-menu()` function in `modules/browse.xqm`.
 
 ## Maps
 To add a Leafletjs or Google map to your browse page, simply add the following tab. This looks for any data matching your browse parameters which also has `tei:location/tei:geo` elements. It can be tweaked to add maps for relationships as well (For a working example see: [http://syriaca.org/persons/browse.html?view=map](http://syriaca.org/persons/browse.html?view=map))
+
   `<li><a href="browse.html?view=map">Map</a></li>`
 
 ## Add paging and sort options.
@@ -43,5 +52,6 @@ You may also add sort options. Currently supported options are:
 Additional sort options can be added by editing the data:add-sort-options() function in modules/lib/data.xqm. 
 
 Sort options should be added to the pagination template using the sort-options paramter: 
+
   `<div data-template="app:pageination" data-template-sort-options="title,author,pubDate"/>`
 
