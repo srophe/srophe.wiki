@@ -15,6 +15,7 @@ Or you can choose to 'chunk' your data, giving you the ability to move data arou
 Or you can customize your own display functions in app.xql
 
 Sample custom function: 
+
 ```
 declare function app:h1($node as node(), $model as map(*)){
     let $title := tei2html:tei2html($model("hits")/descendant::tei:titleStmt/tei:title[1])
@@ -48,7 +49,7 @@ becomes:
 
 or using 'list-description' which lists each related record separately  
 
- '<div data-template="app:internal-relationships" data-template-display="list-description"/>'
+` <div data-template="app:internal-relationships" data-template-display="list-description"/>`
 
 becomes: 
 
