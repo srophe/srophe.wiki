@@ -101,3 +101,52 @@ Options will be displayed in order listed in the above function. Currently avail
 * kml -  KML for data if there is location information in record
 
 See Content Negotiation Module for more information on formats an for help adding additional formats. 
+
+## Contact forms 
+You can add a popup contact form to your record page (or any other page). 
+Add to HTML page:
+
+ `<button class="btn btn-default" data-toggle="modal" data-target="#feedback">Corrections/Additions?</button>`
+ `<div data-template="app:contact-form" data-template-collection="places"/>`
+
+**Configurable options**
+
+Configurable options for the email module should be stored in `/access-config.xml` This file should not be stored in GitHub, save it on your computer and upload it to eXist-db after deploying the application. 
+
+Example email configuration:
+```
+<config>
+   <email>
+        <smtp>SMTP server</smtp>
+        <contact listID="places">
+            <to>email@org.org</to>
+            <cc>email@org.org</cc>
+        </contact>
+        <contact listID="sbd">
+     <to>email1@org.org</to>
+     <to>email2@org.org</to>
+            <cc>email3@org.org</cc>
+        </contact>
+	<!--Default contact -->
+        <contact>
+            <to>email@org.org</to>
+        </contact>
+    </email>
+    <!-- Configuration for recaptcha options -->
+    <recaptcha>
+        <!-- recpatcha secret key can be stored here or as a environment variable. (prefered)  -->
+        <recaptcha-site-key></recaptcha-site-key>
+        <recaptcha-secret-key></recaptcha-secret-key>
+        <recaptcha-secret-key-variable></recaptcha-secret-key-variable>
+    </recaptcha>
+</config>
+```
+
+* email SMTP server: Set SMTP server, if left blank eXist-db will use localhost.
+* email groups: You can set groups by collection id, the listID must match a collection id in your repo-config.xml file. 
+* **reCaptcha**
+* Set your recaptcha-secret-key in the file or as a environment variable. 
+* Include recaptcha-site-key
+
+
+
