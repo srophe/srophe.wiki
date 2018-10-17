@@ -16,7 +16,7 @@ Additional browse options include configurable browse options for different lang
 Examples: 
 * English (defaults to tei:titleStmt/tei:title):
   
-`<li><a href="browse.html?lang=en">English</a></li>`
+  `<li><a href="browse.html?lang=en">English</a></li>`
 
 * English on a specific TEI element:
 
