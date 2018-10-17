@@ -6,7 +6,7 @@ The browse:get-all function has an optional element parameter that can be passed
 `<div data-template="browse:get-all">` should become:  `<div data-template="browse:get-all" data-template-element="tei:titleStmt/tei:title[@level='a']">`
 
 ## Limit to collection or series
-Browse pages can also be limited to a specific data collection as defined in the repo-config.xml file. To limit the browse to a collection or series add a data-template-collection attribute to the `<div data-template="browse:get-all">` div in the browse.html file with your collection name, this must match the collection name in the repo-config.xml file. 
+Browse pages can also be limited to a specific data collection or by TEI series as defined in the repo-config.xml file. To limit the browse to a collection or series add a data-template-collection attribute to the `<div data-template="browse:get-all">` div in the browse.html file with your collection name, this must match the collection name in the repo-config.xml file. 
 Example:
 `<div data-template="browse:get-all" data-template-collection="places">`
 
