@@ -4,6 +4,20 @@ The Srophé Application is an open source TEI publishing framework. Originally d
 
 The software features multilingual browse and search options, faceted search and browse, maps, RDF integration and more. 
 
+## Deploying the application
+
+Clone or fork the repository.
+
+Create a data repository for your TEI records. An easy way to do this is to clone or fork the https://github.com/srophe/srophe-app-data repository, this has all the necessary files for creating an eXist-db deployable application. 
+
+### Add your data
+Add your TEI the data directory in `srophe-app-data/data`. The Srophé Application depends on a unique identifier, for Syriaca.org uses `tei:teiHeader/tei:fileDesc/tei:publicationStmt/tei:idno[@type='URL']` as a unique identifier. It is also possible to use the document uri, changes would have to made in `repo-config.xml` and in `controller.xql` to enable use of the document uri rather then the `tei:idno`.
+
+### Deploy data and application
+In the root directory of each of your new repositories run 'ant' [[https://ant.apache.org/](https://ant.apache.org/)] to build the eXist-db application. A new .xar file will be built and saved in srophe/build/ and srophe-data/build folders. You can install these applications via the eXist-db dashboard [[http://localhost:8080/exist/apps/dashboard/index.html](http://localhost:8080/exist/apps/dashboard/index.html)] using the Package Manager.
+
+Once deployed the application should show up as 'The Srophe web application' on your dashboard. Click on the icon to be taken to the app.
+
 ## What works out of the box
 * Multi-lingual Browse 
 * Multi-lingual Search
