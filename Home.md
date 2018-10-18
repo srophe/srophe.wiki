@@ -4,7 +4,7 @@ The Srophé Application is an open source TEI publishing framework. Originally d
 
 The software features multilingual browse and search options, faceted search and browse, maps, RDF integration and more. 
 
-## Deploying the application
+## Quick setup
 
 Clone or fork the repository.
 
