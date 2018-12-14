@@ -5,8 +5,9 @@ The Srophé Application is an open source TEI publishing framework. Originally d
 The software features multilingual browse and search options, faceted search and browse, maps, RDF integration and more. 
 
 ## Quick setup
+Install eXist-db [http://exist-db.org/exist/apps/homepage/index.html].
 
-Clone or fork the repository.
+Clone or fork the application repository.
 
 Create a data repository for your TEI records. An easy way to do this is to clone or fork the https://github.com/srophe/srophe-app-data repository, this has all the necessary files for creating an eXist-db deployable application. 
 
