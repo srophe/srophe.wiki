@@ -10,9 +10,11 @@ Map functions are defined in modules/lib/map.xql and modules/app.xql.
 ### Other pages
 The function will need to have some data passed to the map function, so it must be nested inside a browse/search/record function. The code below is used on the geo/index.html page to present a map of all records with coordinates. 
 
-```<div data-template="browse:get-all" data-template-element="tei:place/tei:placeName">
+```
+<div data-template="browse:get-all" data-template-element="tei:place/tei:placeName">
             <div data-template="app:display-map"/>
- </div>```
+ </div>
+```
 
 
 ## Call from XQuery
