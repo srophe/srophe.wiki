@@ -1,4 +1,3 @@
-# Maps
 Maps can be added to any page displaying TEI data. Examples: browse, search pages and individual record pages. 
 
 Map functions are defined in modules/lib/map.xql and modules/app.xql.
