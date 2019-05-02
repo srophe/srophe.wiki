@@ -23,7 +23,6 @@ Parameters:
 
 **collection** : 
 Limits by collection name:
-ex:
 * Gateway to the Syriac Saints
 * The Syriac Biographical Dictionary
 * A Guide to Syriac Authors
@@ -86,7 +85,7 @@ Description: Full OAI-PMH documentation can be found: [http://www.openarchives.o
 **metadataPrefix** : What type of data to return.
   Syriaca.org currently supports OAI_DC and TEI. Use values: `oai_dc` or `tei`
 
-**Examples: **
+**examples**
 ```                                
 http://syriaca.org/api/oai.xql?verb=ListSets
 http://syriaca.org/api/oai.xql?verb=ListRecords&amp;metadataPrefix=oai_dc
