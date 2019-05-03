@@ -80,7 +80,7 @@ Add to HTML page: Forth coming
 
 ### Maps - for the current record
 Add to HTML page:
-	<div data-template="app:display-map"/>
+	`<div data-template="app:display-map"/>`
 
 ### Serialization options
 Output options can be specified in the HTML page using the app:other-data-formats() function. 
