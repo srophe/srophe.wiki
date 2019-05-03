@@ -100,7 +100,7 @@ Options will be displayed in order listed in the above function. Currently avail
 * geojson - geoJSON data if there is location information in record
 * kml -  KML for data if there is location information in record
 
-See Content Negotiation Module for more information on formats an for help adding additional formats. 
+See Content Negotiation Module for more information on formats and for help adding additional formats. 
 
 ## Contact forms 
 You can add a popup contact form to your record page (or any other page). 
