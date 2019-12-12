@@ -8,17 +8,31 @@ https://github.com/srophe/srophe-docker
 
 ### Setup
 srophe-docker/
+
 - autodeploy/
+
 --- srophe.xar (srophe eXist application)
+
 --- srophe-data.xar (application TEI data)
+
 --- expath-crypto-exist-lib-0.6.xar (used for GitHub webhook syncing)
+
 --- functx-1.0.xar	(used by Srophe application)
+
 --- githubxq-1.0.5.xar (used for GitHub webhook syncing)
+
 - conf/ (Optional. For making custom changes to the default eXist-db setup)
+
 --- controller-config.xml	(Include only IF you want to change application root)
+
 --- exist-webapp-context.xml (Include only IF you want to change application root)
---- conf.xml (Changes may include changing you cache settings [see: https://exist-db.org/exist/apps/doc/tuning] <db-connection cacheSize="256M" checkMaxCacheSize="true" collectionCache="64M" database="native" files="webapp/WEB-INF/data" pageSize="4096" nodesBuffer="1000" cacheShrinkThreshold="10000" doc-ids="default" minDiskSpace="128M"> )
+
+--- conf.xml (Changes may include changing you cache settings [see: https://exist-db.org/exist/apps/doc/tuning] ```
+<db-connection cacheSize="256M" checkMaxCacheSize="true" collectionCache="64M" database="native" files="webapp/WEB-INF/data" pageSize="4096" nodesBuffer="1000" cacheShrinkThreshold="10000" doc-ids="default" minDiskSpace="128M"> )
+```
+
 - Dockerfile
+
 - docker-compose?
 
 ## Example Docker file, simple single stage:
