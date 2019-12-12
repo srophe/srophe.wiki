@@ -1,11 +1,9 @@
 ##References 
-Offical eXist-db Docker documentation:  [https://github.com/eXist-db/exist/blob/35ef4f35ffd13ab5890857739be40a1351b3a686/exist-docker/src/main/resources-filtered/README.md]
-https://github.com/eXist-db/exist/blob/35ef4f35ffd13ab5890857739be40a1351b3a686/exist-docker/src/main/resources-filtered/README.md
+[Offical eXist-db Docker documentation](https://github.com/eXist-db/exist/blob/35ef4f35ffd13ab5890857739be40a1351b3a686/exist-docker/src/main/resources-filtered/README.md)
 
 ##Requirements
-??
 
-###Sample installation: 
+###Example
 https://github.com/srophe/srophe-docker
 
 ###Setup
