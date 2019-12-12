@@ -27,7 +27,7 @@ srophe-docker/
 
 --- exist-webapp-context.xml (Include only IF you want to change application root)
 
----- conf.xml (Changes may include changing you cache settings [see: https://exist-db.org/exist/apps/doc/tuning])
+---- conf.xml (Changes may include changing you cache settings. See: [https://exist-db.org/exist/apps/doc/tuning](https://exist-db.org/exist/apps/doc/tuning)])
 
 -- Dockerfile
 
