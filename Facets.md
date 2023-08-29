@@ -1,7 +1,6 @@
 The Srophé Application provides a partial facet implementation of the EXPath facet specifications ([http://expath.org/spec/facet](http://expath.org/spec/facet)).
 
 Module: 
-__`modules/lib/facets.xqm`_ - this module has been depreciated _
 `modules/lib/facets.xql` 
 
 ## Configuring facets
