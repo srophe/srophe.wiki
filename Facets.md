@@ -8,16 +8,17 @@ Example facet configuration file: [facet-def.xml](https://github.com/srophe/srop
 
 ### A simple facet for browsing by Syriaca.org series
 ```
-    <facet-definition name="Series">
+    <facet-definition name="series" label="Series">
         <group-by>
-            <sub-path>descendant::tei:seriesStmt/tei:title</sub-path>
+            <sub-path>ancestor::tei:TEI/descendant::tei:seriesStmt/tei:title</sub-path>
         </group-by>
-        <max-values show="10">60</max-values>
+        <max-values show="5">10</max-values>
         <order-by direction="ascending">value</order-by>
     </facet-definition>
 ```
 
-* The name attribute describes the name of the facet, which will show up as the HTML label. 
+* The name attribute describes the name of the facet.
+* Label will become the HTML label. 
 * group-by element specifies how the facet should behave, in this case the default facet function is used. To create a custom facet you would define it here in the function attribute. 
 Example:` <group-by function="facet:authors"> ` (There must then be a matching facet:authors() function in facet.xqm)
 * The group-by/sub-path describes the relative XPath to the element to be faceted on. Make sure there is a range index (see [creating indexes](https://github.com/srophe/srophe/wiki/Indexing)) for the element in this XPath, as it will effect facet performance.
